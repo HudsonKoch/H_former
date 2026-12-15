@@ -42,7 +42,7 @@ Files of each of these need to be read in, in the specified formate (see below):
 
 ### Genotypic Data
 
-![Genotypic data example](Docs/Example_Data_Images/Genotype.png)
+![Genotypic data example](Docs/Example_Data_Images/Genotypes.png)
 
 ### Pedigree Data
 
