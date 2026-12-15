@@ -34,7 +34,7 @@ import H_former
 
 ## Load in Phenotypes, Genotypes, and Pedigrees
 
-Files of each of these need to be read in, in the specified formate (see below):
+Files of each of these need to be read in, in the specified formate (see below). Genotypic data may have varrying dosages and scaling as long as they reflect a numeric value:
 
 | Phenotypic Data | Genotypic Data | Pedigree Data |
 |---|---|---|
