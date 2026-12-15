@@ -31,6 +31,20 @@ Import H_former into your python envirnment:
 ```python
 import H_former 
 ```
+
+## Load in Phenotypes, Genotypes, and Pedigrees
+
+Files of each of these need to be read in, in the specified formate (see below):
+
+
+## Reorder IDs
+
+Ensures the IDs are in the same order in the phenotype, genotype, and pedigree files:
+
+```python
+
+```
+
 ## Ensure Genotypic Data has no NAs
 
 Ensure the genotypic data doens't have NAs, this can be done with any method you like:
@@ -40,5 +54,5 @@ Ensure the genotypic data doens't have NAs, this can be done with any method you
 Build the genotypic converter:
 
 ```python
-
+Geno = build_raw_geno(Genos_exp, device=device)
 ```
