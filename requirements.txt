@@ -1,0 +1,6 @@
+#Requirments 
+numpy
+pandas
+torch
+torch-geometric
+matplotlib
