@@ -7,7 +7,7 @@ H_former is a set of models and the software to easily run them which is used to
 ## Features 
 
 - **H_fomrer with both a linear and FFN finish this uses a combination of attnetion and H to create a learned matrix of importance for each indivudal**
-- **DS H_former which trains from the residual of SSGBLUP to attmept to improve apon an structure remaining in the data**
+- **DS H_former which trains from the residual of SSGBLUP to attmept to improve apon a structure remaining in the data**
 
 ## Installation 
 
@@ -36,18 +36,9 @@ import H_former
 
 Files of each of these need to be read in, in the specified formate (see below):
 
-### Phenotypic Data
-
-![Phenotypic data example](Docs/Example_Data_Images/Phenotypes.png)
-
-### Genotypic Data
-
-![Genotypic data example](Docs/Example_Data_Images/Genotypes.png)
-
-### Pedigree Data
-
-![Pedigree data example](Docs/Example_Data_Images/Pedigree.png)
-
+| Phenotypic Data | Genotypic Data | Pedigree Data |
+|---|---|---|
+| <img src="Docs/Example_Data_Images/Phenotypes.png" alt="Phenotypic data example" width="300"> | <img src="Docs/Example_Data_Images/Genotypes.png" alt="Genotypic data example" width="300"> | <img src="Docs/Example_Data_Images/Pedigree.png" alt="Pedigree data example" width="300"> |
 
 ## Reorder IDs
 
