@@ -6,8 +6,8 @@ H_former is a set of models and the software to easily run them which is used to
 
 ## Features 
 
-- ** H_fomrer with both a linear and FFN finish this uses a combination of attnetion and H to create a learned matrix of importance for each indivudal**
-- ** DS H_former which trains from the residual of SSGBLUP to attmept to improve apon an structure remaining in the data**
+- **H_fomrer with both a linear and FFN finish this uses a combination of attnetion and H to create a learned matrix of importance for each indivudal**
+- **DS H_former which trains from the residual of SSGBLUP to attmept to improve apon an structure remaining in the data**
 
 ## Installation 
 
