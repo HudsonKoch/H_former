@@ -18,3 +18,8 @@ git clone https://github.com/YOUR_USERNAME/H_former.git
 cd H_former
 ```
 
+Install the required dependencies:
+
+```bash
+pip install -r requirements.txt
+```
