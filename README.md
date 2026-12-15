@@ -36,6 +36,18 @@ import H_former
 
 Files of each of these need to be read in, in the specified formate (see below):
 
+### Phenotypic Data
+
+![Phenotypic data example](Docs/Example_Data_Images/Phenotypes.png)
+
+### Genotypic Data
+
+![Genotypic data example](Docs/Example_Data_Images/Genotype.png)
+
+### Pedigree Data
+
+![Pedigree data example](Docs/Example_Data_Images/Pedigree.png)
+
 
 ## Reorder IDs
 
