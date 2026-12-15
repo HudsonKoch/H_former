@@ -31,3 +31,14 @@ Import H_former into your python envirnment:
 ```python
 import H_former 
 ```
+## Ensure Genotypic Data has no NAs
+
+Ensure the genotypic data doens't have NAs, this can be done with any method you like:
+
+## Build Geno
+
+Build the genotypic converter:
+
+```python
+
+```
