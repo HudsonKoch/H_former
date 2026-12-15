@@ -76,3 +76,4 @@ Build the H matrix this will be used for any of the models, h is a base line for
 H = build_relatedness_bias(pedigree=Peds, genotypes=Genos, id_col="ID", sire_col=SIRE_COL, dam_col=DAM_COL, device=device)
 ```
 
+## Build Combiner 
