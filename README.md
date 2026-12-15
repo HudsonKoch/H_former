@@ -73,6 +73,6 @@ Ped = build_pedigree_graph(Peds, device=device, verbose=False)
 Build the H matrix this will be used for any of the models, h is a base line for attnetion and used as a baseline for SSGBLUP:
 
 ```python
-H = h_former.build_relatedness_bias(pedigree=Peds, genotypes=Genos, id_col="ID", sire_col=SIRE_COL, dam_col=DAM_COL, device=device)
+H = build_relatedness_bias(pedigree=Peds, genotypes=Genos, id_col="ID", sire_col=SIRE_COL, dam_col=DAM_COL, device=device)
 ```
 
