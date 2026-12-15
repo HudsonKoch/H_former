@@ -1,6 +1,6 @@
 # H_former
 
-** Genomic prediction of non-additive traits for small populations**
+**Genomic prediction of non-additive traits for small populations.**
 
 H_former is a set of models and the software to easily run them which is used to generate predictions of an individuals phenotype. These predicitions may be used with other packages to help influence future breeding efforts. 
 
