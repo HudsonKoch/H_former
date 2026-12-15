@@ -23,3 +23,11 @@ Install the required dependencies:
 ```bash
 pip install -r requirements.txt
 ```
+
+## Usage 
+
+Import H_former into your python envirnment:
+
+```python
+import H_former 
+```
